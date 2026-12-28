@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE postacert SYSTEM "daticert.dtd">
+<postacert tipo="accettazione" errore="nessuno">
+  <intestazione>
+    <mittente>fornitore@pec.esempio.invalid</mittente>
+    <destinatari tipo="certificato">mario.rossi@pec.esempio.invalid</destinatari>
+    <risposte>fornitore@pec.esempio.invalid</risposte>
+    <oggetto>Fattura n. 2026/118 e preventivo</oggetto>
+  </intestazione>
+  <dati>
+    <gestore-emittente>Esempio PEC S.p.A. (TEST)</gestore-emittente>
+    <data zona="+0100"><giorno>11/12/2026</giorno><ora>10:42:17</ora></data>
+    <identificativo>opec210.20261211104217.12345.67.1.8@pec.esempio.invalid</identificativo>
+    <msgid>&lt;ABC123@esempio.invalid&gt;</msgid>
+    
+    
+  </dati>
+</postacert>

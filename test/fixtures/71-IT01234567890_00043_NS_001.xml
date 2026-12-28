@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns2:NotificaScarto xmlns:ns2="http://www.fatturapa.gov.it/sdi/messaggi/v1.0" versione="1.0"><IdentificativoSdI>11223344557</IdentificativoSdI><NomeFile>IT01234567890_00043.xml.p7m</NomeFile><DataOraRicezione>2026-12-01T10:15:30.000+01:00</DataOraRicezione><ListaErrori><Errore><Codice>00404</Codice><Descrizione>Fattura duplicata</Descrizione><Suggerimento>Verificare se la fattura è già stata trasmessa (dato di prova)</Suggerimento></Errore></ListaErrori><MessageId>998877666</MessageId></ns2:NotificaScarto>

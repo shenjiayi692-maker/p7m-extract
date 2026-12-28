@@ -1,0 +1,44 @@
+{
+  "name": "p7m-extract",
+  "version": "0.1.0",
+  "description": "Extract the document inside Italian .p7m (CAdES / PKCS#7) signed files and read who signed it. Pure JavaScript, no dependencies, works in the browser and in Node.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "p7m-extract": "bin/p7m-extract.js"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "p7m",
+    "p7s",
+    "cades",
+    "pkcs7",
+    "cms",
+    "fatturapa",
+    "fattura-elettronica",
+    "firma-digitale",
+    "digital-signature",
+    "tsd",
+    "m7m"
+  ],
+  "homepage": "https://p7maperto.com/",
+  "author": "Jiayi Shen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shenjiayi692-maker/p7m-extract.git"
+  }
+}

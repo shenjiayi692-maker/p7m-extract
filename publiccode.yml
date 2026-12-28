@@ -1,0 +1,61 @@
+publiccodeYmlVersion: "0.4"
+name: p7m-extract
+applicationSuite: P7M Aperto
+url: "https://github.com/shenjiayi692-maker/p7m-extract.git"
+landingURL: "https://p7maperto.com/"
+softwareVersion: "0.1.0"
+releaseDate: "2026-12-28"
+platforms:
+  - web
+  - windows
+  - mac
+  - linux
+categories:
+  - document-management
+  - e-signature
+developmentStatus: beta
+softwareType: library
+description:
+  it:
+    shortDescription: Estrae il documento dai file firmati .p7m e mostra i dati del firmatario, nel browser o da riga di comando.
+    longDescription: >
+      p7m-extract legge i file firmati digitalmente in formato CAdES (.p7m) e
+      restituisce il documento originale, per esempio il PDF o l'XML di una
+      fattura elettronica, insieme ai dati del firmatario presenti nel
+      certificato. Riconosce le codifiche binaria, Base64 e PEM, le firme
+      multiple, i file con marca temporale (.m7m e .tsd) e le firme separate
+      (.p7s). Funziona nel browser, senza inviare il file a un server, oppure da
+      riga di comando con Node. Non verifica la validità della firma.
+    features:
+      - Estrazione del documento dai file .p7m
+      - Lettura dei dati del firmatario dal certificato
+      - File in Base64, PEM e firme multiple
+      - File con marca temporale .m7m e .tsd
+      - Elaborazione locale, nessun invio a server
+  en:
+    shortDescription: Extracts the document from .p7m signed files and shows the signer's details, in the browser or from the command line.
+    longDescription: >
+      p7m-extract reads files digitally signed in the CAdES format (.p7m) and
+      returns the original document, for example a PDF or the XML of an Italian
+      electronic invoice, together with the signer's details found in the
+      certificate. It handles binary, Base64 and PEM encodings, multiple
+      signatures, files with a timestamp (.m7m and .tsd) and detached signatures
+      (.p7s). It runs in the browser without sending the file to a server, or
+      from the command line with Node. It does not verify signatures.
+    features:
+      - Document extraction from .p7m files
+      - Signer details read from the certificate
+      - Base64, PEM and multiple signatures
+      - Timestamped .m7m and .tsd files
+      - Local processing, nothing sent to a server
+legal:
+  license: MIT
+maintenance:
+  type: community
+  contacts:
+    - name: Jiayi Shen
+      email: hello@p7maperto.com
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en

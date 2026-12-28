@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns2:RicevutaConsegna xmlns:ns2="http://www.fatturapa.gov.it/sdi/messaggi/v1.0" versione="1.0"><IdentificativoSdI>11223344556</IdentificativoSdI><NomeFile>IT01234567890_00042.xml.p7m</NomeFile><DataOraRicezione>2026-11-28T09:00:01.000+01:00</DataOraRicezione><DataOraConsegna>2026-11-28T09:02:44.000+01:00</DataOraConsegna><Destinatario><Codice>ABC1234</Codice><Descrizione>Mario Rossi (prova)</Descrizione></Destinatario><MessageId>998877667</MessageId></ns2:RicevutaConsegna>
